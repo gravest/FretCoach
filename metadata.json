@@ -1,0 +1,6 @@
+{
+  "name": "FretCoach - Interactive Guitar Practice Coach",
+  "description": "Full-screen, real-time interactive guitar practice coach for scales, fretboard mastery, chord progressions, and strumming rhythm with live microphone feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
